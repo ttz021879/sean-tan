@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陳祖淞 Sean Tan｜慈濟基金會</title>
+<meta name="description" content="佛教慈濟慈善事業基金會 執行長特別助理、全球青年發展室主任">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14263F">
+<meta property="og:title" content="陳祖淞 Sean Tan">
+<meta property="og:description" content="佛教慈濟慈善事業基金會 執行長特別助理、全球青年發展室主任">
+<meta property="og:image" content="https://ttz021879.github.io/sean-tan/photo.jpg">
+<meta property="og:url" content="https://ttz021879.github.io/sean-tan/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 姓名用明體，只載入用到的字 -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&text=%E9%99%B3%E7%A5%96%E6%B7%9E%E6%80%9D%E6%93%94SeanTChorig%20&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #14263F;      /* 藍天白雲制服的深藍，主色 */
+    --paper: #FFFFFF;
+    --ink: #14263F;
+    --muted: #586576;     /* 白底上 5.9:1 */
+    --rule: #D9DEE5;
+    --on-navy: #C3CDDA;   /* 深藍底上的次要文字 */
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--navy);
+    color: var(--ink);
+    font-family: -apple-system, "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .card {
+    max-width: 440px;
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0 auto;
+    background: var(--paper);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* 上半：照片與姓名 */
+  .top {
+    background: var(--navy);
+    color: #fff;
+    padding: 36px 24px 28px;
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    gap: 22px;
+    align-items: end;
+  }
+  .top img {
+    width: 105px;
+    height: 168px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+  }
+  .name {
+    margin: 0;
+    font-family: "Noto Serif TC", "Songti TC", "Noto Serif CJK TC", serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.15;
+    letter-spacing: 0.06em;
+  }
+  .alias {
+    display: block;
+    margin-top: 6px;
+    font-size: 17px;
+    letter-spacing: 0.1em;
+    color: var(--on-navy);
+    font-family: inherit;
+    font-weight: 700;
+  }
+  .latin {
+    margin: 14px 0 0;
+    font-family: "Noto Serif TC", Georgia, serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.25;
+  }
+  .latin small {
+    display: block;
+    margin-top: 2px;
+    font-family: -apple-system, "Helvetica Neue", "Noto Sans", sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    color: var(--on-navy);
+  }
+
+  /* 職稱 */
+  .role { padding: 26px 24px 4px; }
+  .role p { margin: 0; }
+  .role .org { font-size: 14px; color: var(--muted); }
+  .role .title { font-size: 19px; font-weight: 600; line-height: 1.45; margin-top: 4px; }
+  .role .en { margin-top: 14px; }
+  .role .en .title { font-size: clamp(13px, 3.8vw, 15px); font-weight: 600; text-wrap: balance; }
+
+  /* 加入通訊錄 */
+  .save {
+    display: block;
+    margin: 24px 24px 8px;
+    padding: 15px 16px;
+    background: var(--navy);
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 6px;
+  }
+  .save span { font-weight: 400; margin-left: 8px; color: var(--on-navy); }
+  .save:active { opacity: .85; }
+
+  /* 聯絡方式 */
+  .contact { margin: 8px 24px 28px; padding: 0; list-style: none; }
+  .contact li { border-bottom: 1px solid var(--rule); }
+  .contact li:last-child { border-bottom: 0; }
+  .contact a, .contact .pending {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    align-items: center;
+    min-height: 58px;
+    padding: 8px 0;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .contact .k { font-size: 14px; color: var(--muted); }
+  .contact .v { font-size: 17px; font-weight: 500; word-break: break-all; }
+  .contact .pending .v { color: var(--muted); font-weight: 400; }
+  .contact a:active { background: #F1F3F6; }
+
+</style>
+</head>
+<body>
+<main class="card">
+
+  <header class="top">
+    <img src="photo.jpg" alt="陳祖淞 Sean Tan" width="105" height="168">
+    <div>
+      <h1 class="name">陳祖淞<span class="alias">思擔</span></h1>
+      <p class="latin" lang="en">Sean Tan<small>Tan Chor Siong</small></p>
+    </div>
+  </header>
+
+  <section class="role">
+    <p class="org">佛教慈濟慈善事業基金會</p>
+    <p class="title">執行長特別助理<br>全球青年發展室主任</p>
+    <div class="en" lang="en">
+      <p class="org">Buddhist Tzu Chi Charity Foundation</p>
+      <p class="title">Special Assistant to the CEO<br>Director, Global Youth Development Office</p>
+    </div>
+  </section>
+
+  <a class="save" href="sean-tan.vcf">加入通訊錄<span lang="en">Save contact</span></a>
+
+  <ul class="contact">
+    <li>
+      <a href="mailto:sean.tan@tzuchi.org">
+        <span class="k">Email</span><span class="v">sean.tan@tzuchi.org</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://line.me/ti/p/~chorsiong">
+        <span class="k">LINE</span><span class="v">chorsiong</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://wa.me/886917401543">
+        <span class="k">WhatsApp</span><span class="v">+886 917 401 543</span>
+      </a>
+    </li>
+  </ul>
+
+</main>
+</body>
+</html>
